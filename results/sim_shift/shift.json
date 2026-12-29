@@ -1,0 +1,49 @@
+{
+  "alpha": 0.1,
+  "n_cal": 400,
+  "R": 20000,
+  "class_means": [
+    0.0,
+    0.7,
+    1.6
+  ],
+  "p_cal": [
+    0.4,
+    0.45,
+    0.15
+  ],
+  "rows": [
+    {
+      "shift": 0.0,
+      "tv": 0.0,
+      "far_unweighted": 0.09905,
+      "bound_alpha_plus_tv": 0.1,
+      "far_weighted": 0.09905,
+      "mc_se": 0.0021
+    },
+    {
+      "shift": 0.25,
+      "tv": 0.0557,
+      "far_unweighted": 0.1326,
+      "bound_alpha_plus_tv": 0.1557,
+      "far_weighted": 0.09865,
+      "mc_se": 0.0021
+    },
+    {
+      "shift": 0.5,
+      "tv": 0.1114,
+      "far_unweighted": 0.16475,
+      "bound_alpha_plus_tv": 0.2114,
+      "far_weighted": 0.09465,
+      "mc_se": 0.0021
+    },
+    {
+      "shift": 0.75,
+      "tv": 0.1671,
+      "far_unweighted": 0.20355,
+      "bound_alpha_plus_tv": 0.2671,
+      "far_weighted": 0.10095,
+      "mc_se": 0.0021
+    }
+  ]
+}

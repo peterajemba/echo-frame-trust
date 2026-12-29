@@ -1,0 +1,143 @@
+{
+  "n_rest": 2000,
+  "n_fail_rest": 412,
+  "n_cal": 1000,
+  "splits": 500,
+  "scores": {
+    "msp": {
+      "auroc": 0.9788569000513561,
+      "aurc": 0.02719392102580972,
+      "tpr_at_far05_empirical": 0.8883495145631068,
+      "a0.05_b0.1": {
+        "far_mean": 0.04943957285582243,
+        "far_q95": 0.06871761471931957,
+        "reject_fail_mean": 0.8808392626955527,
+        "trust_fail_mean": 0.0944139721558825,
+        "share_trust": 0.7686020000000001,
+        "share_review": 0.010424,
+        "share_reject": 0.219894,
+        "share_empty": 0.00108,
+        "n_fail_cal_mean": 205.678
+      },
+      "a0.1_b0.1": {
+        "far_mean": 0.09917719024671887,
+        "far_q95": 0.12422329293225229,
+        "reject_fail_mean": 0.9742210486866917,
+        "trust_fail_mean": 0.025778951313308273,
+        "share_trust": 0.7202739999999999,
+        "share_review": 0.0,
+        "share_reject": 0.23031800000000005,
+        "share_empty": 0.049408,
+        "n_fail_cal_mean": 205.678
+      }
+    },
+    "entropy": {
+      "auroc": 0.9435679611650486,
+      "aurc": 0.0356622457270324,
+      "tpr_at_far05_empirical": 0.7864077669902912,
+      "a0.05_b0.1": {
+        "far_mean": 0.04917079396631365,
+        "far_q95": 0.06819478050466642,
+        "reject_fail_mean": 0.7756618426128109,
+        "trust_fail_mean": 0.09924894140103885,
+        "share_trust": 0.586268,
+        "share_review": 0.21465800000000002,
+        "share_reject": 0.199074,
+        "share_empty": 0.0,
+        "n_fail_cal_mean": 205.678
+      },
+      "a0.1_b0.1": {
+        "far_mean": 0.09909230926065549,
+        "far_q95": 0.12454466065887111,
+        "reject_fail_mean": 0.8442819001264167,
+        "trust_fail_mean": 0.09924894140103885,
+        "share_trust": 0.586268,
+        "share_review": 0.160886,
+        "share_reject": 0.252846,
+        "share_empty": 0.0,
+        "n_fail_cal_mean": 205.678
+      }
+    },
+    "ens_dice": {
+      "auroc": 0.9692077718813431,
+      "aurc": 0.038305242018569025,
+      "tpr_at_far05_empirical": 0.8883495145631068,
+      "a0.05_b0.1": {
+        "far_mean": 0.04941126124960884,
+        "far_q95": 0.06866607580219382,
+        "reject_fail_mean": 0.8776420050428029,
+        "trust_fail_mean": 0.09332330508632697,
+        "share_trust": 0.7691359999999999,
+        "share_review": 0.010578,
+        "share_reject": 0.218652,
+        "share_empty": 0.001634,
+        "n_fail_cal_mean": 205.678
+      },
+      "a0.1_b0.1": {
+        "far_mean": 0.09904096009041476,
+        "far_q95": 0.12408427907445427,
+        "reject_fail_mean": 0.9635025591123574,
+        "trust_fail_mean": 0.03649744088764257,
+        "share_trust": 0.722598,
+        "share_review": 0.0,
+        "share_reject": 0.22923000000000002,
+        "share_empty": 0.048172000000000006,
+        "n_fail_cal_mean": 205.678
+      }
+    },
+    "shape": {
+      "auroc": 0.9140030813626471,
+      "aurc": 0.06834330943165348,
+      "tpr_at_far05_empirical": 0.7742718446601942,
+      "a0.05_b0.1": {
+        "far_mean": 0.04930147289306788,
+        "far_q95": 0.06942957516235118,
+        "reject_fail_mean": 0.7701197796691399,
+        "trust_fail_mean": 0.09782526199594875,
+        "share_trust": 0.569984,
+        "share_review": 0.23199200000000003,
+        "share_reject": 0.198024,
+        "share_empty": 0.0,
+        "n_fail_cal_mean": 205.678
+      },
+      "a0.1_b0.1": {
+        "far_mean": 0.09908415645616621,
+        "far_q95": 0.12409265502504564,
+        "reject_fail_mean": 0.8245744162211306,
+        "trust_fail_mean": 0.09782526199594875,
+        "share_trust": 0.569984,
+        "share_review": 0.18124,
+        "share_reject": 0.248776,
+        "share_empty": 0.0,
+        "n_fail_cal_mean": 205.678
+      }
+    },
+    "learned": {
+      "auroc": 0.980798036242694,
+      "aurc": 0.026729033015365937,
+      "tpr_at_far05_empirical": 0.9029126213592233,
+      "a0.05_b0.1": {
+        "far_mean": 0.04922896597201578,
+        "far_q95": 0.06798020973208002,
+        "reject_fail_mean": 0.9018847590582195,
+        "trust_fail_mean": 0.08983260284753573,
+        "share_trust": 0.769984,
+        "share_review": 0.004862,
+        "share_reject": 0.221536,
+        "share_empty": 0.0036179999999999997,
+        "n_fail_cal_mean": 205.678
+      },
+      "a0.1_b0.1": {
+        "far_mean": 0.0988722870130651,
+        "far_q95": 0.12438114128378112,
+        "reject_fail_mean": 0.9921006989869636,
+        "trust_fail_mean": 0.007899301013036354,
+        "share_trust": 0.716832,
+        "share_review": 0.0,
+        "share_reject": 0.22639800000000002,
+        "share_empty": 0.05677,
+        "n_fail_cal_mean": 205.678
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "echotrust: when not to trust an echocardiography frame"
+authors:
+  - family-names: Ajemba
+    given-names: Peter
+    orcid: "https://orcid.org/0009-0006-4970-6401"
+version: 1.0.0
+date-released: 2026-12-29
+license: MIT
+repository-code: "https://github.com/peterajemba/echo-frame-trust"
